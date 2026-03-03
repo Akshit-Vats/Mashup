@@ -1,0 +1,6 @@
+yt-dlp
+moviepy
+Flask
+python-dotenv
+
+gunicorn
